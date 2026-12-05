@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+dist/
+.env
+.env.local
+play-service-account.json
+*.jks
+*.keystore
