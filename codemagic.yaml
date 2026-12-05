@@ -7,7 +7,9 @@ workflows:
       java: 17
     scripts:
       - name: Install dependencies
-        script: npm install
+        script: |
+          npm install
+          npx expo install --fix
       - name: Generate Android project
         script: npx expo prebuild --platform android
       - name: Build Android APK
